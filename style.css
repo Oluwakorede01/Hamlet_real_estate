@@ -58,19 +58,15 @@ display: block;
 
 }
 
-.icon{
-
-  width: 16px;
-  height: 16px;
-}
-
 #body-area{
 
   width: 100%;
-  height: 1000px;
+  height: 800px;
+  margin-bottom: 20px;
   background-image: url(./pexels-binyaminmellish-106399.jpg);
   background-repeat: no-repeat;
   background-position:center;
+  position: relative;
 }
 
 
@@ -141,20 +137,23 @@ margin-bottom: 20px;
 #details{
 
   width: 80%;
+  top:90%;
+  left: 10%;
   background-color: black;
   height: 100px;
   min-height: 100px;
-  margin: auto;
+  position: absolute;
+  border-radius: 2px;
 }
 .detail{
-  width: 20%;
+  width: 16%;
   float: left;
-  background-color: lightgray;
   margin-top: 20px;
-  height: 50px;
-  line-height: 50px;
+  height: 40px;
+  line-height: 40px;
   padding-left: 10px;
-  padding-right: 10px;
+  padding-right: 5px;
+  color:gray;
 
 }
 
@@ -162,4 +161,31 @@ margin-bottom: 20px;
 
   background-color: peachpuff;
   text-align: center;
+  padding: 2px;
+  color: black;
+}
+
+.detail:nth-child(1){
+margin-left: 20px;
+
+}
+
+.detail:nth-child(2){
+margin-left: 4%;
+margin-right: 4%;
+}
+
+.detail:nth-child(3){
+  margin-right: 4%;
+}
+.detail:nth-child(4){
+
+  margin-right: 4%;
+}
+
+h3{
+  color:white;
+}
+.not-styled{
+  color: black;
 }
