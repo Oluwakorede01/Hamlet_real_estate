@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Contact Page</title>
+</head>
+<body>
+
+  <form action="./processor.html" method="get" onsubmit="return validate()" onreset="formReset()">
+<!-- Client Name -->
+ <label for="clientName">Full Name:</label><br><br>
+ <div><span id="spnIsClientNameValid"></span></div>
+ <input type="text" id="clientName" value="" name="clientName"><br><br>
+<!-- 
+ Client Phone number -->
+<label for="clientPhone">Phone No:</label> <br><br>
+ <div><span id="spnIsClientPhoneValid"></span></div>
+<input type="number" id="clientPhone" value="" name="clientPhone"><br><br>
+
+<!-- Client Address -->
+<label for="clientAddress">Home Address:</label><br><br>
+<div><span id="spnIsClientAddressValid"></span></div>
+<input type="text" id="clientAddress" value="" name="clientAddress"><br><br>
+
+<!-- client Email -->
+<label for="clientEmail">Email Address</label><br><br>
+<div><span id="spnIsClientEmailValid"></span></div>
+<input type="email" id="clientEmail" value="" name="clientEmail"><br><br>
+
+<!-- Client Gender -->
+<label for="clientGender" >Gender</label>
+<div><span id="spnIsClientGenderValid"></span></div>
+<label for="maleGender">Male</label>
+<input type="radio" id="maleGender" value="Male" name="cltGender"><br><br>
+<label for="femaleGender">Female</label>
+<input type="radio" id="femaleGender" value="Female" name="cltGender"><br><br>
+
+<!-- Property -->
+<label for="property">Select Property</label>
+<select name="properties" id="Property">
+  <option value="-1" >--Select--</option>
+  <option value="House" >House</option>
+  <option value="Car">Car</option>
+  <option value="Land" >Land</option>
+</select>
+<d> <span id="spnIsClientPropertyValid"></span></div>
+
+<br><br>
+
+<!-- Submit and reset button -->
+<input type="submit" value="SUBMIT">
+<input type="reset" value="RESET">
+  </form>
+  
+  <script src="./script.js"></script>
+</body>
+</html>
